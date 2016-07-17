@@ -18,6 +18,8 @@ Par défaut, l'outil va créer une arborescence de fichiers dans la home de l'ut
 
 Lorsque l'on veut ajouter un nouvel utilisateur, on crée un dossier avec l'ID de l'utilisateur dans le dossier users. On dépose dans le dossier keystore le certificat P12 associé (exemple : USERXXX.p12).  
 
-On lance ensuite le script de création d'utilisateur avec les bons paramètres. 
+On lance ensuite le script bialx-ebics-creation.bat de création d'utilisateur avec les bons paramètres. 
 
 ## Téléchargement d'un fichier
+
+On paramètre correctement le script bialx-ebics-telechargement.bat. Le fichier cible est ensuite disponible dans le dossier downloads de l'arborescence. Il peut arriver que des erreurs du type 'Connection reset' apparaissent, mais elles n'empêchent pas le téléchargement du fichier.
