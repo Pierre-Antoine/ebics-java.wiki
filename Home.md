@@ -20,6 +20,8 @@ Lorsque l'on veut ajouter un nouvel utilisateur, on crée un dossier avec l'ID d
 
 On lance ensuite le script bialx-ebics-creation.bat de création d'utilisateur avec les bons paramètres. 
 
+**Lors d'une première utilisation du script, il faut créer l'arborescence suivante au préalable et y déposer le fichier P12 : /ebics/client/users/USER_ID/keystore. Le reste de l'arborescence sera créé automatiquement.**
+
 ## Téléchargement d'un fichier
 
 On paramètre correctement le script bialx-ebics-telechargement.bat. Le fichier cible est ensuite disponible dans le dossier downloads de l'arborescence. Il peut arriver que des erreurs du type 'Connection reset' apparaissent, mais elles n'empêchent pas le téléchargement du fichier.
