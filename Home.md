@@ -4,6 +4,7 @@ Par défaut, l'outil va créer une arborescence de fichiers dans la home de l'ut
 
 
 └── client
+
     ├── downloads
     ├── log
     ├── serialized
